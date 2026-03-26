@@ -1,0 +1,18 @@
+[00:01:46.609] Server  LOG     ✓ Ready in 77.4s
+[00:01:53.041] Server  LOG     ○ Compiling / ...
+[00:03:16.685] Server  LOG     [Firebase] Successfully initialized with project: "city-20b3b"
+[00:03:20.423] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:20.423] Browser WARN    [Firebase] Missing or undefined environment variables: NEXT_PUBLIC_FIREBASE_API_KEY, NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN, NEXT_PUBLIC_FIREBASE_PROJECT_ID, NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET, NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID, NEXT_PUBLIC_FIREBASE_APP_ID
+[00:03:20.423] Browser LOG     [Firebase] Successfully initialized with project: city-20b3b
+[00:03:21.683] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:21.683] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:03:21.683] Browser LOG     %c[Vercel Web Analytics]%c [view] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1774566218630} /_vercel/insights/view
+[00:03:29.947] Browser WARN    Google Maps JavaScript API warning: NoApiKeys https://developers.google.com/maps/documentation/javascript/error-messages#no-api-keys
+[00:19:33.945] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'C:\Users\Siso Sifumba\Downloads\toiletmanagementsystem2221 (1)\app'
+[00:19:33.960] Server  ERROR   ⨯ "unhandledRejection:" Error: ENOENT: no such file or directory, scandir 'C:\Users\Siso Sifumba\Downloads\toiletmanagementsystem2221 (1)\app'
+[00:19:33.971] Server  ERROR   ⨯ "unhandledRejection: " Error: ENOENT: no such file or directory, scandir 'C:\Users\Siso Sifumba\Downloads\toiletmanagementsystem2221 (1)\app'
+[00:19:38.530] Server  LOG     ✓ Finished writing to filesystem cache in 11.2s
+[00:19:38.740] Server  LOG     ✓ Compiled in 64.7s
+[00:19:52.565] Server  LOG     ✓ Finished writing to filesystem cache in 10.4s
+[00:23:45.750] Server  LOG     ✓ Finished filesystem cache database compaction in 31.3s
+[00:23:46.587] Server  LOG     ✓ Finished writing to filesystem cache in 29.8s
